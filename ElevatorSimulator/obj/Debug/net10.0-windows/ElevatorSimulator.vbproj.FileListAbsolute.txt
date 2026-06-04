@@ -1,0 +1,14 @@
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ElevatorSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ElevatorSimulator.AssemblyInfoInputs.cache
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ElevatorSimulator.AssemblyInfo.vb
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ElevatorSimulator.vbproj.CoreCompileInputs.cache
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\bin\Debug\net10.0-windows\ElevatorSimulator.exe
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\bin\Debug\net10.0-windows\ElevatorSimulator.deps.json
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\bin\Debug\net10.0-windows\ElevatorSimulator.runtimeconfig.json
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\bin\Debug\net10.0-windows\ElevatorSimulator.dll
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\bin\Debug\net10.0-windows\ElevatorSimulator.pdb
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ElevatorSimulator.dll
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\refint\ElevatorSimulator.dll
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ElevatorSimulator.pdb
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ElevatorSimulator.genruntimeconfig.cache
+C:\Users\Zhanlyn\OneDrive\Desktop\ElevatorSimulator\obj\Debug\net10.0-windows\ref\ElevatorSimulator.dll
